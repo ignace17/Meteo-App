@@ -22,4 +22,7 @@ Ouvrez le dossier dans VS Code.
 
 Utilisez l'extension Live Server pour lancer index.html.
 
+
 (Nécessite une clé API OpenWeather pour fonctionner).
+
+Lien Démo -- https://ignace17.github.io/Meteo-App/
